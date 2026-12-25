@@ -1,5 +1,7 @@
 # Markdown记事本
 
+[![License: MITNC-1.0](https://img.shields.io/badge/License-MITNC--1.0-red.svg)](LICENSE)
+
 一个功能强大的Markdown笔记工具，支持实时预览、多标签页编辑和WebDAV云备份
 
 ## 界面示意图
